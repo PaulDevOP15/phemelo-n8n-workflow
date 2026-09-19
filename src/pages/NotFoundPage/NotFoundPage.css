@@ -1,0 +1,29 @@
+.not-found-page {
+  max-width: 32rem;
+  margin: clamp(2rem, 6vw, 3.5rem) auto;
+  padding: clamp(1.5rem, 4vw, 2.25rem);
+  text-align: center;
+  background-color: var(--color-surface);
+  border: 1px solid rgba(24, 48, 62, 0.08);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  animation: fade-rise var(--motion-base) ease both;
+}
+
+.not-found-page h1 {
+  margin-bottom: 0.75rem;
+  font-family: var(--font-display);
+}
+
+.not-found-page p {
+  color: var(--color-text-muted);
+  margin-bottom: 1.75rem;
+}
+
+.not-found-page__link {
+  text-decoration: none;
+}
+
+.not-found-page__link:hover {
+  text-decoration: none;
+}
